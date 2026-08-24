@@ -48,7 +48,12 @@ export const SCHOOLS_DATA = [
     place: 'Main Road, Kovilpatti',
     coordinates: { lat: 9.1765, lng: 77.8712 },
     color: '#059669', // Emerald Green
-    badgeBg: 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40'
+    badgeBg: 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40',
+    admissionStats: {
+      '2024': { totalStudents: 45, joinedNEC: 2 },
+      '2025': { totalStudents: 49, joinedNEC: 9 },
+      '2026': { totalStudents: 47, joinedNEC: 0 }
+    }
   },
   {
     id: 'sch-2',
@@ -61,7 +66,12 @@ export const SCHOOLS_DATA = [
     place: 'Inam Maniyachi Village, Kovilpatti',
     coordinates: { lat: 9.1620, lng: 77.8790 },
     color: '#2563eb', // Royal Blue
-    badgeBg: 'bg-blue-500/20 text-blue-300 border-blue-500/40'
+    badgeBg: 'bg-blue-500/20 text-blue-300 border-blue-500/40',
+    admissionStats: {
+      '2024': { totalStudents: 220, joinedNEC: 10 },
+      '2025': { totalStudents: 265, joinedNEC: 13 },
+      '2026': { totalStudents: 280, joinedNEC: 12 }
+    }
   },
   {
     id: 'sch-3',
@@ -74,7 +84,12 @@ export const SCHOOLS_DATA = [
     place: 'East Kovilpatti, Kovilpatti',
     coordinates: { lat: 9.1680, lng: 77.8820 },
     color: '#2563eb',
-    badgeBg: 'bg-blue-500/20 text-blue-300 border-blue-500/40'
+    badgeBg: 'bg-blue-500/20 text-blue-300 border-blue-500/40',
+    admissionStats: {
+      '2024': { totalStudents: 110, joinedNEC: 5 },
+      '2025': { totalStudents: 145, joinedNEC: 3 },
+      '2026': { totalStudents: 165, joinedNEC: 10 }
+    }
   },
   {
     id: 'sch-4',
@@ -100,7 +115,12 @@ export const SCHOOLS_DATA = [
     place: 'Nalattinputhur Road, Kovilpatti',
     coordinates: { lat: 9.1810, lng: 77.8780 },
     color: '#2563eb',
-    badgeBg: 'bg-blue-500/20 text-blue-300 border-blue-500/40'
+    badgeBg: 'bg-blue-500/20 text-blue-300 border-blue-500/40',
+    admissionStats: {
+      '2024': { totalStudents: 21, joinedNEC: 2 },
+      '2025': { totalStudents: 35, joinedNEC: 4 },
+      '2026': { totalStudents: 45, joinedNEC: 3 }
+    }
   },
   {
     id: 'sch-6',
@@ -139,7 +159,12 @@ export const SCHOOLS_DATA = [
     place: 'Old Bus Stand Area, Kovilpatti',
     coordinates: { lat: 9.1700, lng: 77.8670 },
     color: '#059669',
-    badgeBg: 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40'
+    badgeBg: 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40',
+    admissionStats: {
+      '2024': { totalStudents: 85, joinedNEC: 19 },
+      '2025': { totalStudents: 95, joinedNEC: 19 },
+      '2026': { totalStudents: 95, joinedNEC: 11 }
+    }
   },
   {
     id: 'sch-9',
@@ -217,7 +242,12 @@ export const SCHOOLS_DATA = [
     place: 'Station Road, Kovilpatti',
     coordinates: { lat: 9.1728, lng: 77.8760 },
     color: '#059669',
-    badgeBg: 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40'
+    badgeBg: 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40',
+    admissionStats: {
+      '2024': { totalStudents: 98, joinedNEC: 22 },
+      '2025': { totalStudents: 95, joinedNEC: 15 },
+      '2026': { totalStudents: 100, joinedNEC: 20 }
+    }
   },
   {
     id: 'sch-15',
@@ -230,7 +260,12 @@ export const SCHOOLS_DATA = [
     place: 'PVP Nagar, Kovilpatti',
     coordinates: { lat: 9.1755, lng: 77.8685 },
     color: '#059669',
-    badgeBg: 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40'
+    badgeBg: 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40',
+    admissionStats: {
+      '2024': { totalStudents: 95, joinedNEC: 10 },
+      '2025': { totalStudents: 75, joinedNEC: 16 },
+      '2026': { totalStudents: 93, joinedNEC: 14 }
+    }
   },
   {
     id: 'sch-16',
