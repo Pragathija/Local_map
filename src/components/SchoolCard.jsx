@@ -9,22 +9,21 @@ export default function SchoolCard({ institution, onClose }) {
     ? `https://www.google.com/maps/dir/?api=1&origin=${COLLEGE_DATA.coordinates.lat},${COLLEGE_DATA.coordinates.lng}&destination=${institution.coordinates.lat},${institution.coordinates.lng}&travelmode=driving`
     : `https://www.google.com/maps/search/?api=1&query=${institution.coordinates.lat},${institution.coordinates.lng}`;
 
-  const batches = ['2024', '2025', '2026'];
+  const batches = ['2023', '2024', '2025'];
 
   return (
     <div className="absolute bottom-4 right-4 z-20 w-80 sm:w-96 bg-white rounded-lg p-4 border border-slate-300 shadow-lg animate-in fade-in slide-in-from-bottom-2 duration-200 max-h-[calc(100vh-6rem)] overflow-y-auto">
       {/* Card Header */}
       <div className="flex items-start justify-between gap-2 mb-2">
         <div>
-          <span className={`inline-block text-[11px] font-semibold px-2 py-0.5 rounded mb-1 ${
-            isCollege 
-              ? 'bg-amber-100 text-amber-800'
-              : institution.category === 'cbse' 
-              ? 'bg-blue-100 text-blue-800' 
+          <span className={`inline-block text-[11px] font-semibold px-2 py-0.5 rounded mb-1 ${isCollege
+            ? 'bg-amber-100 text-amber-800'
+            : institution.category === 'cbse'
+              ? 'bg-blue-100 text-blue-800'
               : institution.category === 'dual'
-              ? 'bg-purple-100 text-purple-800'
-              : 'bg-emerald-100 text-emerald-800'
-          }`}>
+                ? 'bg-purple-100 text-purple-800'
+                : 'bg-emerald-100 text-emerald-800'
+            }`}>
             {institution.categoryLabel || institution.board}
           </span>
           <h3 className="font-bold text-slate-900 text-sm leading-snug">
@@ -32,7 +31,7 @@ export default function SchoolCard({ institution, onClose }) {
           </h3>
         </div>
 
-        <button 
+        <button
           onClick={onClose}
           className="text-slate-400 hover:text-slate-700 p-1 text-xs"
         >

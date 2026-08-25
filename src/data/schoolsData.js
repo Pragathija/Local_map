@@ -6,9 +6,9 @@ export function calculateDistance(lat1, lon1, lat2, lon2) {
   const a =
     Math.sin(dLat / 2) * Math.sin(dLat / 2) +
     Math.cos(lat1 * (Math.PI / 180)) *
-      Math.cos(lat2 * (Math.PI / 180)) *
-      Math.sin(dLon / 2) *
-      Math.sin(dLon / 2);
+    Math.cos(lat2 * (Math.PI / 180)) *
+    Math.sin(dLon / 2) *
+    Math.sin(dLon / 2);
   const c = 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
   const distance = R * c;
   return Math.round(distance * 100) / 100; // Round to 2 decimal places
@@ -50,9 +50,9 @@ export const SCHOOLS_DATA = [
     color: '#059669', // Emerald Green
     badgeBg: 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40',
     admissionStats: {
-      '2024': { totalStudents: 45, joinedNEC: 2 },
-      '2025': { totalStudents: 49, joinedNEC: 9 },
-      '2026': { totalStudents: 47, joinedNEC: 0 }
+      '2023': { totalStudents: 45, joinedNEC: 2 },
+      '2024': { totalStudents: 49, joinedNEC: 9 },
+      '2025': { totalStudents: 47, joinedNEC: 0 }
     }
   },
   {
@@ -68,9 +68,9 @@ export const SCHOOLS_DATA = [
     color: '#2563eb', // Royal Blue
     badgeBg: 'bg-blue-500/20 text-blue-300 border-blue-500/40',
     admissionStats: {
-      '2024': { totalStudents: 220, joinedNEC: 10 },
-      '2025': { totalStudents: 265, joinedNEC: 13 },
-      '2026': { totalStudents: 280, joinedNEC: 12 }
+      '2023': { totalStudents: 220, joinedNEC: 10 },
+      '2024': { totalStudents: 265, joinedNEC: 13 },
+      '2025': { totalStudents: 280, joinedNEC: 12 }
     }
   },
   {
@@ -86,9 +86,9 @@ export const SCHOOLS_DATA = [
     color: '#2563eb',
     badgeBg: 'bg-blue-500/20 text-blue-300 border-blue-500/40',
     admissionStats: {
-      '2024': { totalStudents: 110, joinedNEC: 5 },
-      '2025': { totalStudents: 145, joinedNEC: 3 },
-      '2026': { totalStudents: 165, joinedNEC: 10 }
+      '2023': { totalStudents: 110, joinedNEC: 5 },
+      '2024': { totalStudents: 145, joinedNEC: 3 },
+      '2025': { totalStudents: 165, joinedNEC: 10 }
     }
   },
   {
@@ -117,9 +117,9 @@ export const SCHOOLS_DATA = [
     color: '#2563eb',
     badgeBg: 'bg-blue-500/20 text-blue-300 border-blue-500/40',
     admissionStats: {
-      '2024': { totalStudents: 21, joinedNEC: 2 },
-      '2025': { totalStudents: 35, joinedNEC: 4 },
-      '2026': { totalStudents: 45, joinedNEC: 3 }
+      '2023': { totalStudents: 21, joinedNEC: 2 },
+      '2024': { totalStudents: 35, joinedNEC: 4 },
+      '2025': { totalStudents: 45, joinedNEC: 3 }
     }
   },
   {
@@ -161,9 +161,9 @@ export const SCHOOLS_DATA = [
     color: '#059669',
     badgeBg: 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40',
     admissionStats: {
-      '2024': { totalStudents: 85, joinedNEC: 19 },
-      '2025': { totalStudents: 95, joinedNEC: 19 },
-      '2026': { totalStudents: 95, joinedNEC: 11 }
+      '2023': { totalStudents: 85, joinedNEC: 19 },
+      '2024': { totalStudents: 95, joinedNEC: 19 },
+      '2025': { totalStudents: 95, joinedNEC: 11 }
     }
   },
   {
@@ -244,9 +244,9 @@ export const SCHOOLS_DATA = [
     color: '#059669',
     badgeBg: 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40',
     admissionStats: {
-      '2024': { totalStudents: 98, joinedNEC: 22 },
-      '2025': { totalStudents: 95, joinedNEC: 15 },
-      '2026': { totalStudents: 100, joinedNEC: 20 }
+      '2023': { totalStudents: 98, joinedNEC: 22 },
+      '2024': { totalStudents: 95, joinedNEC: 15 },
+      '2025': { totalStudents: 100, joinedNEC: 20 }
     }
   },
   {
@@ -262,9 +262,9 @@ export const SCHOOLS_DATA = [
     color: '#059669',
     badgeBg: 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40',
     admissionStats: {
-      '2024': { totalStudents: 95, joinedNEC: 10 },
-      '2025': { totalStudents: 75, joinedNEC: 16 },
-      '2026': { totalStudents: 93, joinedNEC: 14 }
+      '2023': { totalStudents: 95, joinedNEC: 10 },
+      '2024': { totalStudents: 75, joinedNEC: 16 },
+      '2025': { totalStudents: 93, joinedNEC: 14 }
     }
   },
   {
@@ -316,7 +316,7 @@ export const PROCESSED_SCHOOLS = SCHOOLS_DATA.map(school => {
     school.coordinates.lat,
     school.coordinates.lng
   );
-  
+
   // Calculate approximate drive time (average speed 30km/h in city + 2 mins buffer)
   const driveMinutes = Math.max(2, Math.round((distanceKm / 30) * 60 + 2));
 
@@ -339,7 +339,7 @@ export function generateRoutePoints(origin, destination) {
   // Add road waypoint deviation
   const deltaLat = (destination.lat - origin.lat);
   const deltaLng = (destination.lng - origin.lng);
-  
+
   const curveLat = midLat + deltaLng * 0.15;
   const curveLng = midLng - deltaLat * 0.15;
 
